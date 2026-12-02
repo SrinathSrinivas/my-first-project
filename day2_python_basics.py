@@ -6,7 +6,7 @@ print("Hello AI Engineering Bootcamp")
 # --- Variables ---
 name = "Srinath"
 day = 2
-score = 78.5
+score = 91.5
 is_learning = True
 
 print("Name:", name)
