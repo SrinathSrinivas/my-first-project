@@ -2,7 +2,7 @@
 from llm_client import MODEL, get_client
 
 # Real mode: Ollama's OpenAI-compatible endpoint at http://localhost:11434/v1
-# Mock mode: python hello_llm.py --mock
+# Offline (simulated) mode: python hello_llm.py --offline
 client = get_client()
 
 response = client.chat.completions.create(

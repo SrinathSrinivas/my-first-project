@@ -67,6 +67,6 @@ class _Completions:
         return SimpleNamespace(choices=[SimpleNamespace(message=message)], usage=usage)
 
 
-class MockOpenAI:
+class OfflineClient:
     def __init__(self, *_, **__):
         self.chat = SimpleNamespace(completions=_Completions())

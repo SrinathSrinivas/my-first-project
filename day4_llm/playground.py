@@ -1,6 +1,6 @@
 """Day 4 - playground tasks 1-4 from the LLM handout, run against local Ollama.
 
-Usage:  python playground.py [tokens|temperature|refinement|grounding|all] [--mock]
+Usage:  python playground.py [tokens|temperature|refinement|grounding|all] [--offline]
 """
 import sys
 
@@ -108,7 +108,7 @@ TASKS = {
 }
 
 if __name__ == "__main__":
-    args = [a for a in sys.argv[1:] if a != "--mock"]
+    args = [a for a in sys.argv[1:] if a != "--offline"]
     choice = args[0] if args else "all"
     if choice != "all" and choice not in TASKS:
         sys.exit(f"Unknown task '{choice}'. Choose from: {', '.join(TASKS)}, all")
