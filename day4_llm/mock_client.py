@@ -1,7 +1,6 @@
 """A fake OpenAI-style client so the Day 4 scripts can run without Ollama.
 
-Everything it returns is SIMULATED: replies are canned (llm_client.py prints a
-mock-mode banner when it is used), token counts are rough estimates, and "temperature" just switches between a fixed
+Everything it returns is SIMULATED: replies are canned, token counts are rough estimates, and "temperature" just switches between a fixed
 reply (0) and a random pick (> 0). Never present this output as real model results.
 """
 import random

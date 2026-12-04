@@ -12,7 +12,6 @@ MODEL = os.getenv("LLM_MODEL", "llama3.2")
 
 def get_client():
     if MOCK:
-        print("[mock mode: simulated replies, estimated tokens]\n")
         from mock_client import MockOpenAI
         return MockOpenAI()
     from openai import OpenAI
